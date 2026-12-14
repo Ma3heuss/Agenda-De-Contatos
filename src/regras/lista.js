@@ -16,6 +16,7 @@
 
 // a função nomesDosContatos(contatos), que devolve a lista só com os nomes, na mesma ordem
 // aula lista a fundo
+import { inicial } from './texto.js';
 
 
 export function nomesDosContatos(contatos) {
@@ -50,3 +51,25 @@ export function ordenarPorNome(contatos){
     copiaOrdem.sort((a,b) => a.nome.localeCompare(b.nome));
     return copiaOrdem
 }
+
+// Os contatos separados pela inicial do nome: { A: [...], B: [...] }.
+// Cada letra guarda os contatos na ordem em que vieram.
+// aula sem rasurar o original
+export function agruparPorLetra(contatos) {
+  return contatos.reduce((grupos, contato) => {
+    const letra = inicial(contato.nome);
+    if (grupos[letra] === undefined) {
+      grupos[letra] = [];
+    }
+    grupos[letra].push(contato);
+    return grupos;
+  }, {});
+}
+// devolve quem faz aniversario no mes, no dia menoar ao maior
+
+export function aniversariantesDoMes(contatos, mes) {
+  let listaMes = contatos.filter((contato) => (contato.aniversario !== null && contato.aniversario.mes === mes));
+  listaMes = listaMes.sort((a, b) => a.aniversario.dia - b.aniversario.dia);
+  return listaMes
+}
+
