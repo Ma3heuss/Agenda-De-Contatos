@@ -11,6 +11,9 @@
 // a funcao criarContato(id, dados), que devolve a ficha de um contato novo
 // A ficha de um contato novo. Os textos perdem os espaços das pontas,
 // e todo contato novo começa fora dos favoritos.
+
+import { NOMES_DOS_GRUPOS } from './grupos.js';
+
 // aula: objetos
 
 export function criarContato(id, dados) {
@@ -28,12 +31,6 @@ export function criarContato(id, dados) {
 // a funcao descreverContato(contato), que devolve a linha do contato, como Mariana souza,  (11) 98765-4321, Amigos
 // aula: objetos
 
-// O nome de cada grupo, do jeito que aparece na tela.
-const NOMES_DOS_GRUPOS = {
-  familia: 'Família',
-  amigos: 'Amigos',
-  trabalho: 'Trabalho',
-};
 
 // Uma linha com o nome, o telefone e o grupo: 'Mariana Souza, (11) 98765-4321, Amigos'.
 export function descreverContato(contato) {

@@ -4,7 +4,9 @@ Projeto 2 do curso Programador Mobile. Uma agenda de contatos de celular: as reg
 (criar, descrever, buscar, ordenar, agrupar, adicionar, editar, remover e conferir contatos)
 são funções em JavaScript, com testes no Jest, e uma página web pronta usa essas funções.
 
-<!-- Etapa 4: troque este comentário por uma frase sua sobre o que a agenda faz. -->
+## Agenda faz
+
+A agenda permite cadastrar, visualizar, pesquisar, editar e excluir contatos. Também organiza os contatos em ordem alfabética e os agrupa pela letra inicial do nome, facilitando a localização e o gerenciamento das informações.
 
 ## Como rodar
 
@@ -26,8 +28,9 @@ npx serve .
 Abra `http://localhost:3000/web/` no navegador. A página da pasta `web/` veio pronta no kit e
 chama as funções de `src/regras/`.
 
-<!-- Etapa 4: coloque aqui o print da página, salvo em docs/agenda.png:
-![A agenda no navegador, com a busca e a lista por letra](docs/agenda.png) -->
+## Demonstração
+
+![Agenda de Contatos](docs/agenda.png)
 
 ## Pastas
 
